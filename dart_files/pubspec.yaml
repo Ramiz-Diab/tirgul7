@@ -1,0 +1,11 @@
+name: dart_files
+description: Source copies of the Tutorial 7 app files (copy them into notes_app/lib).
+publish_to: none
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: any
